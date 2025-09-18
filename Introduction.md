@@ -1,4 +1,15 @@
-Aujourd’hui, afin de répondre aux besoins d’observation et d’analyse spatiale dans de nombreux domaines
+Problématique 
+’arbre occupe ainsi une place centrale dans la préservation de la qualité de vie. Afin de connaître son
+patrimoine communal arboré, la Ville d’Arcachon a réalisé un inventaire. Ainsi, les arbres sont identifiés,
+localisés, référencés. La commune dispose des essences, de la vulnérabilité et de l’état sanitaire de chaque
+arbre. Cela permet aux services des espaces verts d’effectuer une veille, d’anticiper les potentiels élagages
+ou nettoyages nécessaires. Le stage a d’abord consisté à reprendre ce travail et à l’inscrire dans la Charte.
+Un travail de concertation a été mené entre les services de la Ville pour arriver à un document grand
+public qui devrait être publié au cours du mois de juillet 2025. Ce travail de concertation, d’écriture et de
+relecture a été un temps fort de ce stage. Pour aller plus loin j’ai proposé à ma maître de stage de réaliser
+une analyse plus approfondie des arbres urbains sur le domaine public et privé à Arcachon. L’objectif
+était de pouvoir disposer des données sur la présence d’arbres sur le domaine privé, leur essence, leur
+capacité de stockage carbone, la typologie de leur répartition.Aujourd’hui, afin de répondre aux besoins d’observation et d’analyse spatiale dans de nombreux domaines
 de l’action publique (prévention des risques, observation de la ressource forestière, aménagement du
 territoire), l’IGN met à disposition du grand public, une base open data contenant les données altimétriques
 acquises par LIDAR haute densité (HD) sur l’ensemble du territoire métropolitain. Ce projet permet de
