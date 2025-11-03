@@ -50,13 +50,10 @@ Chaque arbre a ainsi été associé à une capacité de stockage carbone.
 
 ## 4.3 Validation des résultats
 
-Au-delà de la validation visuelle ([[Figure 2](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-2-validation-visuelle-des-r%C3%A9sultats)](#figure-2-validation-visuelle-des-résultats)), il est possible d’effectuer un calcul du nombre de prédictions correctes sur le nombre total de prédictions données.
+Au-delà de la validation visuelle ([[Figure 2](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-2-validation-visuelle-des-r%C3%A9sultats)]), il est possible d’effectuer un calcul du nombre de prédictions correctes sur le nombre total de prédictions données.
 Ce **taux de prédictions correctes est de 86 %**, ce qui signifie que 86 sur 100 espèces prédites sont correctes.
 Au regard du nombre d’espèces présentes, cela représente un score relativement performant.
 Ce score serait meilleur si l’analyse portait sur une futaie régulière.
-
-![Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain des arbres situés sur le domaine public.](détection1%20arbre%20LIDAR%20x%20recensement.png)
-*Figure 2 – Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain.*
 
 
 <p align="center">
@@ -71,7 +68,10 @@ Ce score serait meilleur si l’analyse portait sur une futaie régulière.
 
 À partir de ces analyses, il a été possible de construire une **cartographie de la densité du couvert arboré** et de la **capacité de stockage de CO₂** ([[Figure 3](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-3-cartographie-des-densit%C3%A9s)](#figure-3-cartographie-des-densités)).
 
-| ![Densité du couvert arboré des Pinus Pinaster.](Densité_couvert.png) | ![Densité de capacité de stockage CO₂.](densité_stockage.png) |
+
+
+
+| ![Densité du couvert arboré des Pinus Pinaster.](https://github.com/user-attachments/assets/c6400076-0258-4c68-a296-70f3912ea014") | ![Densité de capacité de stockage CO₂.](https://github.com/user-attachments/assets/9e81ef8b-7631-4c4c-b76e-f9455349c081) |
 | :-------------------------------------------------------------------: | :-----------------------------------------------------------: |
 |          (a) Densité du couvert arboré des *Pinus pinaster*.          |            (b) Densité de capacité de stockage CO₂.           |
 
