@@ -3,14 +3,13 @@
 Afin de visualiser les résultats du Tableau1, c’est-à-dire les arbres détectés et classifiés, une carte interactive a été générée. 
 
 
-La bibliothèque [**[folium](https://python-visualization.github.io/folium/latest/)**](https://python-visualization.github.io/folium/latest/) a permis de projeter les arbres sur un fond de carte.
+La bibliothèque [**[folium](https://python-visualization.github.io/folium/latest/)**] a permis de projeter les arbres sur un fond de carte.
 Les coordonnées des arbres, initialement exprimées dans le système métrique **Lambert 93 (EPSG:2154)**, ont été converties en **latitude et longitude (EPSG:4326)** grâce à la librairie [**[pyproj](https://pyproj4.github.io/pyproj/stable/)**].
 Cela permet d’afficher une carte pour comprendre visuellement les distributions spatiales des essences d’arbres.
 Cette étape de visualisation offre un outil de validation qualitative des résultats du modèle et permet d’identifier d’éventuelles incohérences géographiques ou erreurs de classification.
 Aussi, afin de rendre l’utilisation plus fluide, un pop-up s’ouvre lorsque l’utilisateur survole le polygone.
 
-
-![Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.](Detection1%20arbre.png)
+<img width="806" height="484" alt="Detection1 arbre" src="https://github.com/user-attachments/assets/89e8774c-f42f-4bf4-a801-a4274409ed09" />
 *Figure 1 – Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.*
 
 ---
