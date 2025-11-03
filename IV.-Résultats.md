@@ -58,6 +58,13 @@ Ce score serait meilleur si l’analyse portait sur une futaie régulière.
 ![Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain des arbres situés sur le domaine public.](détection1%20arbre%20LIDAR%20x%20recensement.png)
 *Figure 2 – Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain.*
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4d0fcb5c-b7e8-49d3-a9d1-30e04722070c" width="80%" alt="Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain.">
+  <br>
+  <em> Figure 2 – Validation visuelle des résultats entre les données LiDAR et les données issues du recensement terrain.</em>
+</p>
+
 ---
 
 # 4.4 Signification des résultats
