@@ -10,7 +10,7 @@ Cette étape de visualisation offre un outil de validation qualitative des résu
 Aussi, afin de rendre l’utilisation plus fluide, un pop-up s’ouvre lorsque l’utilisateur survole le polygone.
 
 <img width="806" height="484" alt="Detection1 arbre" src="https://github.com/user-attachments/assets/89e8774c-f42f-4bf4-a801-a4274409ed09" />
-*Figure 1 – Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.*
+Figure 1 – Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.*
 
 ---
 
