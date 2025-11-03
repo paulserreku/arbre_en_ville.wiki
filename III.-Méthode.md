@@ -1,8 +1,12 @@
 # 3.1 Objectif et mise en œuvre
 Afin de mettre en place cette analyse, il est d’abord nécessaire de répertorier toutes les données disponibles sur la commune. Pour cela, après une demande, la société Arbonaute a transmis un fichier shape contenant les données géoréférencées du recensement terrain des arbres urbains à Arcachon. Une fois ces données acquises, l’objectif était d’étendre cette analyse à l’ensemble des arbres présents sur la commune, c’est-à-dire les arbres situés sur le domaine public, ainsi que ceux sur les parcelles privées. Pour cela, les données LIDAR fournies par l’IGN ont été utilisées et mis en place une méthode d’analyse décrite dans la Figure 3 
 
-<img width="470" height="669" alt="Diagramme vierge-2" src="https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f" />
-Figure 3 – Logigramme de détection, de classification et modélisation des arbres urbains sur la commune d’Arcachon (33)
+<figure align="center">
+  <img src="https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f" 
+       alt="Logigramme de détection, de classification et modélisation des arbres urbains sur la commune d’Arcachon (33)" 
+       width="60%">
+  <figcaption><strong>Figure 3 –</strong> Logigramme de détection, de classification et modélisation des arbres urbains sur la commune d’Arcachon (33).</figcaption>
+</figure>
 
 # 3.2 Utilisation des données LIDAR
 ## 3.2.1 Principe général de fonctionnement
@@ -24,9 +28,12 @@ Figure 4 :
 ## 3.3.2 Détection des cimes d’arbres
 Les cimes ont été identifiées comme des points hauts locaux dans le CHM. Une fenêtre circulaire permet de chercher les maxima dans un rayon adapté à la taille attendue des arbres. Un seuil de hauteur minimale est appliqué pour ne garder que les arbres et exclure les buissons ou autres objets bas.
 
-<img width="482" height="332" alt="CHM" src="https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba" />
-
-Figure 4 – Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]
+<figure align="center">
+  <img src="https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba"
+       alt="Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]"
+       width="70%">
+  <figcaption><strong>Figure 4 –</strong> Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009].</figcaption>
+</figure>
 
 ## 3.3.3 Délimitation des couronnes
 Les couronnes des arbres sont construites à partir des cimes détectées. Un pixel est ajouté à une couronne si sa hauteur est suffisante par rapport au sol, et si la différence de hauteur avec le pixel précédent n’est pas trop forte. La taille maximale des couronnes est limitée pour éviter qu’elles deviennent trop grandes ou qu’elles fusionnent entre elles.
@@ -45,8 +52,12 @@ Un ensemble de données a été constitué avec pour variables explicatives les 
 ## 3.3.8 Modélisation par apprentissage supervisé
 L’algorithme CatBoostClassifier (Figure 5) a été utilisé pour effectuer la classification multiclasse des essences d’arbres. CatBoost est un algorithme open source de machine learning développé par Yandex. Il repose sur un boosting de gradient, c’est-à-dire qu’on segmente des variables faibles et des variables fortes en fonction de leur puissance explicative. Cela est particulièrement adapté aux jeux de données hétérogènes, et pour lesquels il n’y a pas d’explications scientifiques. Ici, il n’y a pas d’explication de causalité entre, par exemple, l’élongation d’un arbre et son essence. 
 
-<img width="961" height="793" alt="Schéma-explicatif" src="https://github.com/user-attachments/assets/b9507c99-c8a7-4ba9-bc00-60280df1d320" />
+<figure align="center">
+  <img src="https://github.com/user-attachments/assets/b9507c99-c8a7-4ba9-bc00-60280df1d320"
+       alt="Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage"
+       width="75%">
+  <figcaption><strong>Figure 5 –</strong> Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage.</figcaption>
+</figure>
 
-Figure 5 – Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage.
 ## 3.3.9 Évaluation des performances
 Les performances du modèle ont été évaluées sur l’ensemble de test à l’aide de l’accuracy, c’est-à-dire le nombre de prédictions correctes sur le nombre total de prédictions données.
