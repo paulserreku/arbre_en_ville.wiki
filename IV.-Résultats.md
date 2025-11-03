@@ -71,7 +71,7 @@ Ce score serait meilleur si l’analyse portait sur une futaie régulière.
 
 
 
-| ![Densité du couvert arboré des Pinus Pinaster.](https://github.com/user-attachments/assets/c6400076-0258-4c68-a296-70f3912ea014") | ![Densité de capacité de stockage CO₂.](https://github.com/user-attachments/assets/9e81ef8b-7631-4c4c-b76e-f9455349c081) |
+| ![Densité du couvert arboré des Pinus Pinaster.](https://github.com/user-attachments/assets/fe8f0477-7ec0-4f42-8301-b864a9adccfa) | ![Densité de capacité de stockage CO₂.](https://github.com/user-attachments/assets/9e81ef8b-7631-4c4c-b76e-f9455349c081) |
 | :-------------------------------------------------------------------: | :-----------------------------------------------------------: |
 |          (a) Densité du couvert arboré des *Pinus pinaster*.          |            (b) Densité de capacité de stockage CO₂.           |
 
