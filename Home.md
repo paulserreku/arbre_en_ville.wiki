@@ -1,4 +1,5 @@
-Bienvenue sur le Wiki du projet arbre en ville. 
+Bienvenue sur le Wiki du projet. 
 
 
 Ce travail est issu d'un projet de recherche réalisé durant l'été 2025. Pour toute information supplémentaire, n'hésitez pas à contacter l'auteur. 
+
