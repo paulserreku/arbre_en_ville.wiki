@@ -1,12 +1,9 @@
 # 3.1 Objectif et mise en œuvre
 Afin de mettre en place cette analyse, il est d’abord nécessaire de répertorier toutes les données disponibles sur la commune. Pour cela, après une demande, la société Arbonaute a transmis un fichier shape contenant les données géoréférencées du recensement terrain des arbres urbains à Arcachon. Une fois ces données acquises, l’objectif était d’étendre cette analyse à l’ensemble des arbres présents sur la commune, c’est-à-dire les arbres situés sur le domaine public, ainsi que ceux sur les parcelles privées. Pour cela, les données LIDAR fournies par l’IGN ont été utilisées et mis en place une méthode d’analyse décrite dans la Figure 3 
 
-<figure align="center">
-  <img src="https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f" 
-       alt="Logigramme de détection, de classification et modélisation des arbres urbains sur la commune d’Arcachon (33)" 
-       width="60%">
-  <figcaption><strong>Figure 3 –</strong> Logigramme de détection, de classification et modélisation des arbres urbains sur la commune d’Arcachon (33).</figcaption>
-</figure>
+
+
+![Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33)](https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f)
 
 # 3.2 Utilisation des données LIDAR
 ## 3.2.1 Principe général de fonctionnement
@@ -28,12 +25,9 @@ Figure 4 :
 ## 3.3.2 Détection des cimes d’arbres
 Les cimes ont été identifiées comme des points hauts locaux dans le CHM. Une fenêtre circulaire permet de chercher les maxima dans un rayon adapté à la taille attendue des arbres. Un seuil de hauteur minimale est appliqué pour ne garder que les arbres et exclure les buissons ou autres objets bas.
 
-<figure align="center">
-  <img src="https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba"
-       alt="Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]"
-       width="70%">
-  <figcaption><strong>Figure 4 –</strong> Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009].</figcaption>
-</figure>
+
+![Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]](https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba)
+
 
 ## 3.3.3 Délimitation des couronnes
 Les couronnes des arbres sont construites à partir des cimes détectées. Un pixel est ajouté à une couronne si sa hauteur est suffisante par rapport au sol, et si la différence de hauteur avec le pixel précédent n’est pas trop forte. La taille maximale des couronnes est limitée pour éviter qu’elles deviennent trop grandes ou qu’elles fusionnent entre elles.
