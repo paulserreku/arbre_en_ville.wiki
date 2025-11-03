@@ -102,10 +102,10 @@ L’outil permet aussi de **simplifier l’instruction des demandes** en localis
 
 ---
 
-## 4.5.2 Suivre le parc d’arbres sur l’espace public
+## 4.5.2 Suivre le parc arboré
 
-L’utilisation d’**ARBOCLIMAT** permet de disposer d’un **outil d’aide à la décision**, afin d’estimer les **services écosystémiques** rendus par le parc d’arbres urbains.
-Il permet également de réaliser des **scénarios de plantation**, d’associer des essences adaptées aux conditions locales et aux objectifs visés (ex. lutte contre les îlots de chaleur urbains, protection de la biodiversité), et même d’évaluer la **valeur économique d’un arbre**.
+L’utilisation d’**ARBOCLIMAT** permet de disposer d’un **outil d’aide à la décision**, afin d’estimer les **services écosystémiques** rendus par des parcelles et ainsi orienter les modèles de gestion.
+Il permet également de réaliser des **scénarios de plantation**, d’associer des essences adaptées aux conditions locales et aux objectifs visés, et même d’évaluer la **valeur économique d’un arbre**.
 
 ---
 
