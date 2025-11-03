@@ -6,7 +6,7 @@ Afin de mettre en place cette analyse, il est d’abord nécessaire de répertor
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f" width="50%" alt="Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33)">
   <br>
-  <em>Figure 1 – Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33).</em>
+  <em>Figure 3 – Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33).</em>
 </p>
 
 
@@ -32,7 +32,11 @@ Figure 4 :
 Les cimes ont été identifiées comme des points hauts locaux dans le CHM. Une fenêtre circulaire permet de chercher les maxima dans un rayon adapté à la taille attendue des arbres. Un seuil de hauteur minimale est appliqué pour ne garder que les arbres et exclure les buissons ou autres objets bas.
 
 
-![Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]](https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4491be5-e8b4-4c20-a563-90ee39eeaaba" width="50%" alt="Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009]">
+  <br>
+  <em>Figure 4 – Illustration du principe de création du MNC à partir des MNS et MNT d’après Bonnet [2009].</em>
+</p>
 
 
 ## 3.3.3 Délimitation des couronnes
@@ -52,12 +56,14 @@ Un ensemble de données a été constitué avec pour variables explicatives les 
 ## 3.3.8 Modélisation par apprentissage supervisé
 L’algorithme CatBoostClassifier (Figure 5) a été utilisé pour effectuer la classification multiclasse des essences d’arbres. CatBoost est un algorithme open source de machine learning développé par Yandex. Il repose sur un boosting de gradient, c’est-à-dire qu’on segmente des variables faibles et des variables fortes en fonction de leur puissance explicative. Cela est particulièrement adapté aux jeux de données hétérogènes, et pour lesquels il n’y a pas d’explications scientifiques. Ici, il n’y a pas d’explication de causalité entre, par exemple, l’élongation d’un arbre et son essence. 
 
-<figure align="center">
-  <img src="https://github.com/user-attachments/assets/b9507c99-c8a7-4ba9-bc00-60280df1d320"
-       alt="Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage"
-       width="75%">
-  <figcaption><strong>Figure 5 –</strong> Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage.</figcaption>
-</figure>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9507c99-c8a7-4ba9-bc00-60280df1d320" width="50%" alt="Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage">
+  <br>
+  <em>Figure 5 – Schéma explicatif du fonctionnement de l’algorithme CatBoost utilisé pour l’apprentissage.</em>
+</p>
+
+
 
 ## 3.3.9 Évaluation des performances
 Les performances du modèle ont été évaluées sur l’ensemble de test à l’aide de l’accuracy, c’est-à-dire le nombre de prédictions correctes sur le nombre total de prédictions données.
