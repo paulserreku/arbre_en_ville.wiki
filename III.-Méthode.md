@@ -2,10 +2,14 @@
 Afin de mettre en place cette analyse, il est d’abord nécessaire de répertorier toutes les données disponibles sur la commune. Pour cela, après une demande, la société Arbonaute a transmis un fichier shape contenant les données géoréférencées du recensement terrain des arbres urbains à Arcachon. Une fois ces données acquises, l’objectif était d’étendre cette analyse à l’ensemble des arbres présents sur la commune, c’est-à-dire les arbres situés sur le domaine public, ainsi que ceux sur les parcelles privées. Pour cela, les données LIDAR fournies par l’IGN ont été utilisées et mis en place une méthode d’analyse décrite dans la Figure 3 
 
 
-([[Figure 1](https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f)](#Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33))).
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f" width="50%" alt="Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33)">
+  <br>
+  <em>Figure 1 – Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33).</em>
+</p>
 
 
-![Logigramme de détection, de classification et modélisation des arbres sur la commune d’Arcachon (33)](https://github.com/user-attachments/assets/e2177eef-dd5e-4a6f-8059-037ca13e3d5f)
 
 # 3.2 Utilisation des données LIDAR
 ## 3.2.1 Principe général de fonctionnement
