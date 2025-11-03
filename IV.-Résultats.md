@@ -94,10 +94,11 @@ Aujourd’hui, ce contrôle repose principalement sur les signalements des voisi
 
 Cet outil constitue un **levier de contrôle efficace contre les abattages sauvages**, en apportant une **preuve géolocalisée, objectivable et datable** des modifications de la canopée.
 Intégré à un **système d’information géographique (SIG)**, il facilite également le croisement avec les données cadastrales pour identifier les propriétaires et engager, si besoin, des démarches administratives ou juridiques.
-L’outil permet aussi de **simplifier l’instruction des demandes** en localisant facilement l’arbre au sein de la parcelle et en connaissant ses propriétés écologiques ([[Figure 4](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-4-interface-de-formulaire)](#figure-4-interface-de-formulaire)).
+L’outil permet aussi de **simplifier l’instruction des demandes** en localisant facilement l’arbre au sein de la parcelle et en connaissant ses propriétés écologiques ([[Figure 4](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-4-interface-de-formulaire)]).
 
-![La cartographie est reliée à un formulaire qui permet d’enregistrer des événements (demande d’abattage, coupe, nettoyage...).](Formulaire%20enregistrement%20event.png)
+![La cartographie est reliée à un formulaire qui permet d’enregistrer des événements (demande d’abattage, coupe, nettoyage...).](https://github.com/user-attachments/assets/fffb437f-0beb-4daf-aa72-c4f440e21bd4)
 *Figure 4 – Interface de formulaire pour l’enregistrement des événements liés aux arbres.*
+
 
 ---
 
