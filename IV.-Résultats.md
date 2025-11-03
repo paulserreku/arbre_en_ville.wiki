@@ -1,20 +1,21 @@
-## 4.1 Affichage des résultats
+# 4.1 Affichage des résultats
 
 Afin de visualiser les résultats du Tableau1, c’est-à-dire les arbres détectés et classifiés, une carte interactive a été générée. 
 
 
 La bibliothèque [**[folium](https://python-visualization.github.io/folium/latest/)**](https://python-visualization.github.io/folium/latest/) a permis de projeter les arbres sur un fond de carte.
-Les coordonnées des arbres, initialement exprimées dans le système métrique **Lambert 93 (EPSG:2154)**, ont été converties en **latitude et longitude (EPSG:4326)** grâce à la librairie [**[pyproj](https://pyproj4.github.io/pyproj/stable/)**](https://pyproj4.github.io/pyproj/stable/).
+Les coordonnées des arbres, initialement exprimées dans le système métrique **Lambert 93 (EPSG:2154)**, ont été converties en **latitude et longitude (EPSG:4326)** grâce à la librairie [**[pyproj](https://pyproj4.github.io/pyproj/stable/)**].
 Cela permet d’afficher une carte pour comprendre visuellement les distributions spatiales des essences d’arbres.
 Cette étape de visualisation offre un outil de validation qualitative des résultats du modèle et permet d’identifier d’éventuelles incohérences géographiques ou erreurs de classification.
 Aussi, afin de rendre l’utilisation plus fluide, un pop-up s’ouvre lorsque l’utilisateur survole le polygone.
+
 
 ![Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.](Detection1%20arbre.png)
 *Figure 1 – Cartographie du couvert forestier à Arcachon (33) en fonction de la hauteur des arbres.*
 
 ---
 
-## 4.2 Calcul des indicateurs
+# 4.2 Calcul des indicateurs
 
 L’objectif de cette étude est de disposer d’indicateurs sur :
 
@@ -27,7 +28,7 @@ Si la répartition spécifique et le nombre d’individus sont déjà connus, il
 Pour cela, l’[[ADEME](https://infos.ademe.fr/magazine-septembre-2021/dossier/larbre-en-ville-une-solution-dadaptation-fondee-sur-la-nature/)](https://infos.ademe.fr/magazine-septembre-2021/dossier/larbre-en-ville-une-solution-dadaptation-fondee-sur-la-nature/) fournit un outil, **ARBOCLIMAT**, qui permet de définir pour un arbre – à partir de son essence et de sa taille – sa capacité de stockage en fonction du temps.
 Chaque arbre a ainsi été associé à une capacité de stockage carbone.
 
-### Caractéristiques d’un échantillon d’arbres localisés
+## Caractéristiques d’un échantillon d’arbres localisés
 
 | Geometry      | Hauteur max (m) | Espèce prédite         | Type      | Taille des arbres | Stock carbone |
 | ------------- | --------------- | ---------------------- | --------- | ----------------- | ------------- |
@@ -56,7 +57,7 @@ Ce score serait meilleur si l’analyse portait sur une futaie régulière.
 
 ---
 
-## 4.4 Signification des résultats
+# 4.4 Signification des résultats
 
 À partir de ces analyses, il a été possible de construire une **cartographie de la densité du couvert arboré** et de la **capacité de stockage de CO₂** ([[Figure 3](https://github.com/paulserreku/arbre_en_ville/wiki/_new#figure-3-cartographie-des-densit%C3%A9s)](#figure-3-cartographie-des-densités)).
 
@@ -68,12 +69,12 @@ Ce score serait meilleur si l’analyse portait sur une futaie régulière.
 
 ---
 
-## 4.5 Utilisation des résultats
+# 4.5 Utilisation des résultats
 
 Une fois développé, il convient de rendre cet outil disponible et utilisable par les différents services de la Ville.
 En effet, cette cartographie peut avoir différentes utilisations.
 
-### 4.5.1 Disposer d’un outil pour contrôler les abattages sauvages sur les parcelles privées
+## 4.5.1 Disposer d’un outil pour contrôler les abattages sauvages sur les parcelles privées
 
 L’utilisation des données **LiDAR** permet de suivre l’évolution des arbres sur les parcelles privées qu’il n’est pas possible de surveiller.
 En effectuant cette analyse à intervalles réguliers, il devient possible de détecter les variations d’implantation d’arbres, notamment les disparitions soudaines de houppiers chez les particuliers.
@@ -90,14 +91,14 @@ L’outil permet aussi de **simplifier l’instruction des demandes** en localis
 
 ---
 
-### 4.5.2 Suivre le parc d’arbres sur l’espace public
+## 4.5.2 Suivre le parc d’arbres sur l’espace public
 
 L’utilisation d’**ARBOCLIMAT** permet de disposer d’un **outil d’aide à la décision**, afin d’estimer les **services écosystémiques** rendus par le parc d’arbres urbains.
 Il permet également de réaliser des **scénarios de plantation**, d’associer des essences adaptées aux conditions locales et aux objectifs visés (ex. lutte contre les îlots de chaleur urbains, protection de la biodiversité), et même d’évaluer la **valeur économique d’un arbre**.
 
 ---
 
-### 4.5.3 Compléter un tableau de bord des politiques publiques environnementales
+## 4.5.3 Compléter un tableau de bord des politiques publiques environnementales
 
 Cette cartographie peut aussi s’intégrer dans un **tableau de bord global** relatif aux politiques environnementales et urbaines.
 Cela permettrait de disposer d’**indicateurs chiffrés, évolutifs et factuels** relatifs à la gestion du patrimoine naturel et foncier :
